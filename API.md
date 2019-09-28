@@ -59,3 +59,18 @@
     <td>checks user credentials to log in</td>
   </tr>
 </table>
+
+<table>
+  <tr font="bold">
+    <th>Method</th>
+    <th>Route</th>
+    <th>Params</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>POST</td>
+    <td>/users/getUser</td>
+    <td>username</td>
+    <td>returns user if exists</td>
+  </tr>
+</table>

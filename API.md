@@ -14,6 +14,20 @@
     <td>returns all users</td>
   </tr>
 </table>
+<table>
+  <tr font="bold">
+    <th>Method</th>
+    <th>Route</th>
+    <th>Params</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>GET</td>
+    <td>/users/:username</td>
+    <td>username</td>
+    <td>returns user if exists</td>
+  </tr>
+</table>
 
 <table>
   <tr font="bold">
@@ -27,21 +41,6 @@
     <td>/users/</td>
     <td>User</td>
     <td>creates a new user</td>
-  </tr>
-</table>
-
-<table>
-  <tr font="bold">
-    <th>Method</th>
-    <th>Route</th>
-    <th>Params</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td>DELETE</td>
-    <td>/users/:username</td>
-    <td>username</td>
-    <td>deletes a user</td>
   </tr>
 </table>
 
@@ -68,9 +67,9 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td>GET</td>
+    <td>DELETE</td>
     <td>/users/:username</td>
     <td>username</td>
-    <td>returns user if exists</td>
+    <td>deletes a user</td>
   </tr>
 </table>

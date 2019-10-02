@@ -68,8 +68,8 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td>POST</td>
-    <td>/users/getUser</td>
+    <td>GET</td>
+    <td>/users/:username</td>
     <td>username</td>
     <td>returns user if exists</td>
   </tr>

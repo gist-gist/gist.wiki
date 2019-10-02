@@ -39,8 +39,8 @@
   </tr>
   <tr>
     <td>DELETE</td>
-    <td>/users/:id</td>
-    <td>User ID</td>
+    <td>/users/:username</td>
+    <td>username</td>
     <td>deletes a user</td>
   </tr>
 </table>
